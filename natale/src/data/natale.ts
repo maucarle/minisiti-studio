@@ -186,7 +186,7 @@ export const ideeRegalo: Idea[] = [
   { nome: 'Calendario annuale con una foto', prezzo: '29 €', cosa: '30x45, carta fine art opaca, tutto l\'anno su un solo foglio.', per: ['casa', 'nonni', 'pensiero'], foto: 'regali/calendario-annuale-1.jpg' },
   { nome: 'Calendario annuale con tre foto', prezzo: '36 €', cosa: '30x45, carta fine art opaca, tre immagini e tutto l\'anno su un foglio.', per: ['casa', 'nonni'], foto: 'regali/calendario-annuale-3.jpg' },
   { nome: 'Puzzle', prezzo: '39 €', cosa: '30x45, 252 pezzi, con la stampa di riferimento e la custodia.', per: ['pensiero', 'nonni'], foto: 'regali/puzzle.jpg' },
-  { nome: 'Foto Desk', prezzo: '39 €', cosa: 'una stampa su passepartout, con il piedistallo in ceramica fatto a mano.', per: ['nonni', 'casa'], foto: 'regali/foto-desk.jpg' },
+  { nome: 'Foto Desk', prezzo: '39 €', cosa: 'un supporto rigido rivestito, fatto a mano, e tre stampe su passepartout da alternare quando volete.', per: ['nonni', 'casa'], foto: 'regali/foto-desk.jpg' },
   { nome: 'Foto su tela', prezzo: 'da 40 €', cosa: 'stampata in studio sulla tela e montata sul telaio.', per: ['casa'], foto: 'regali/tela.jpg' },
   { nome: 'Pannello', prezzo: 'da 40 €', cosa: 'leggero e moderno, spessore 10 o 20 mm, bordo nero o bianco.', per: ['casa'], foto: 'regali/pannello.jpg' },
   { nome: 'Cornice in legno con passepartout', prezzo: 'da 50 €', cosa: 'in legno bianco, nero o naturale, con il passepartout. La stampa si aggiunge a parte.', per: ['casa', 'nonni'], foto: 'regali/cornice.jpg' },
