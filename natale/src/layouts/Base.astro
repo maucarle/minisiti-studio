@@ -108,6 +108,8 @@ const canonico = new URL(Astro.url.pathname, Astro.site).href;
           el.hidden = oggi > el.dataset.giorno || (el.dataset.dal ? oggi < el.dataset.dal : false);
         });
         document.querySelectorAll('[data-mini-attiva]').forEach(function (el) { el.hidden = finita; });
+        document.querySelectorAll('[data-mini-finita]').forEach(function (el) { el.hidden = !finita; });
+        document.querySelectorAll('[data-mini-scheda]').forEach(function (el) { el.toggleAttribute('data-finita', finita); });
       })();
     </script>
 
